@@ -1,4 +1,5 @@
 ## 상단 메뉴의 Projects 탭에서 확인 가능합니다.
+[바로가기](https://github.com/orgs/Team-Nerd5/projects/2/views/3)
 
 ### Item
 하나의 일감, 이슈를 정의하는 공간입니다.
