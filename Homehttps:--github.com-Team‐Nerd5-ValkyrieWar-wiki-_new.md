@@ -1,7 +1,5 @@
-## 미션가이드
+## 🗺 미션가이드
 * [미션가이드 링크](https://stump-maiasaura-c6e.notion.site/2fb975ee74f8802fa660c37568627954?source=copy_link)
-
-## 🗺 가이드맵
 
 ### Rules
 * [프로젝트 규칙](언리얼-프로젝트-규칙): 언리얼 프로젝트 규칙
